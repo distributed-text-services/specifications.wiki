@@ -84,4 +84,7 @@ forms of search and specify them first.
 
 # Citation resolution service
 
-Any service needs to be able to translate citations between its formats and the canonical format.
+Any service needs to be able to translate citations between its formats and the canonical format. A standard API call will be provided for this service.
+
+* Example: Given a canonical DTS URI, a CTS system needs to be able to furnish the equivalent CTS URI
+* Example: Given a canonical CTS URI, a CTS system needs to are able to furnish the equivalent DTS URI
