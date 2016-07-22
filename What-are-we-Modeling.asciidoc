@@ -59,10 +59,10 @@ A collection is also a *thing*, and has an *identifier URN* of the form:
 
 It can also have any number of URLs.
 
-* Collections mirror ontologies
-* We don't tell you what ontology to use in the system
-* Domains can agree on ontologies
-* One item can exist in any number of ontologies
+* Collections mirror ontologies.  Nested collections represent the levels of hierarchy in an ontology.
+* We don't tell you what ontology to use in the system.  Each domain can use an ontology appropriate to its needs.
+* Domains can agree on ontologies that are standard within a given domain.
+* One item can exist in any number of ontologies.
 
 # API
 
