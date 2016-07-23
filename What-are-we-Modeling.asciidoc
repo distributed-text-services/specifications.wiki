@@ -80,12 +80,15 @@ The following operations are likely to be needed in the API. We should identify 
 forms of search and specify them first.
 
 * Navigation - Collections and resources, each have metadata
-* Queries on metadata - name/value pairs
+* Queries and searches can be scoped
 ** globally
 ** in collections
 ** in collections with given metadata
+** by range, identified by milestones
+* Queries on metadata - name/value pairs
 * Full text search
 ** in practice, SOLR or Elastic Search - ideally with knowledge of ancient Greek
+* Retrieve text in a range identified by milestones
 * Search by lemma
 * Search by morphology
 * Syntactic search
