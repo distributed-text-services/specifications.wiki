@@ -1,3 +1,5 @@
 DTS proposals and discussion papers:
 
+* [[A Distributed Text Service Modeling Proposal | http://lombardpress.org/2016/06/12/DTS-modeling-proposal/]]
+* [[A LAWD's-eye view of DTS | https://github.com/lawdi/LAWD/blob/master/docs/LAWD_and_DTS.md]]
 * [[What are we Modeling]].
