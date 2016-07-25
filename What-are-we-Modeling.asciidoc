@@ -6,7 +6,7 @@ A *thing* contains both metadata and data.
 This section lists the basic *things* we need to model. Each entity has an
 *identity URN*, which is a URN with the following format:
 
-+urn:dts:{component}:{id}+
++urn:dts:{naming authority}:{id}+
 
 The *identity URN* is completely orthogonal to ontologies or physical
 locations.  Any thing can exist in any number of ontologies. Ontologies
@@ -23,7 +23,6 @@ contain metadata identifying the image that it transcribes.
 
 * Abstract work. No digital instances), optional in some domains.
 ** Examples: The Gospel of John.  Homer's Odyssey.
-** URN: +urn:dts:work:{id}+
 * Manuscript. Corresponds to a physical artifact such as a papyrus or a scroll.
 ** Example: P66
 ** URN: +urn:dts:manuscript:{id}+
@@ -31,7 +30,7 @@ contain metadata identifying the image that it transcribes.
 ** an image can be of anything
 ** an image of a manuscript identifies the corresponding manuscript (see above)
 ** Example: A digital image of P66
-** URN: +urn:dts:image:{id}+
+** ########
 * Transcription
 ** of a manuscript or an image
 ** may or may not have positional data
@@ -39,14 +38,12 @@ contain metadata identifying the image that it transcribes.
 ** may or may not support aligned texts (e.g. using milestones or a table)
 ** may contain multiple representations of the base text, e.g. raw, with morphological analysis, with syntactic analysis
 ** Example: a transcription of P66
-** URN +urn:dts:transcription:{id}+
 * Critical text
 ** of one or more manuscripts, e.g. Sinaiticus, Papyrii.info, NA28
 ** modeling the relationship to manuscripts is optional
 ** may contain multiple representations of the base text, e.g. raw, with morphological analysis, with syntactic analysis
 ** may contain milestones which can be addressed directly or retrieved in ranges
 ** Example: Nestle-Aland 28
-** URN: +urn:dts:criticaltext:{id}
 ** Apparatus is an optional part of a critical text
 *** The Apparatus is not always captured in OCR, even when it does exist
 * Translation
@@ -55,11 +52,8 @@ contain metadata identifying the image that it transcribes.
 ** URN: +urn:dts:translation:{language}:{id}+
 * Commentary
 ** of an abstract work or critical edition or translation 
-** URN: +urn:dts:commentary:{id}+
 * Lexicon
-** URN: +urn:dts:lexicon:{id}+
 * Grammar
-** URN: +urn:dts:grammar:{id}+
 
 # Collection
 
