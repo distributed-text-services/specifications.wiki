@@ -4,3 +4,4 @@ DTS proposals and discussion papers:
 * [[A LAWD's-eye view of DTS | https://github.com/lawdi/LAWD/blob/master/docs/LAWD_and_DTS.md]]
 * [[What are we Modeling]].
 * [[DTS as Collections | http://imgur.com/DB6GaPO]]
+  * [[Text on DTS as Collections |https://github.com/distributed-text-services/API/wiki/DTS-As-Collections]]
