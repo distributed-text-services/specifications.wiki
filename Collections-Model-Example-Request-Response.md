@@ -1,13 +1,18 @@
 # SCTA Use Case
 
-(Collections-view proposal for http://lombardpress.org/2016/06/12/DTS-modeling-proposal/)
-(Using an expand option to reduce the # of queries, but it can also be accomplished in [individual queries](https://github.com/distributed-text-services/API/blob/master/models/collections.json))
+Collections-view proposal for http://lombardpress.org/2016/06/12/DTS-modeling-proposal/
 
-Request for a top level WorkGroup:
+Using an expand option to reduce the # of queries, but it can also be accomplished in [individual queries](https://github.com/distributed-text-services/API/blob/master/models/collections.json)
+
+All ontology URIs are for demonstration purposes only and don't purport to be real.
+
+See also [Source files](https://github.com/distributed-text-services/API/tree/master/models)
+
+**Request for a top level WorkGroup:**
 
 `/collections/http%3A%2F%2Fscta.info%2Fresource%2Fscta?expand=1`
 
-Response:
+**Response:**
 
 ```
 {
@@ -118,11 +123,11 @@ Response:
     ]
   }
 ```
-Request for a second level Workgroup:
+**Request for a second level Workgroup:**
 
 `/collections/http%3A%2F%2Fscta.info%2Fresource%2Fscta%23esententia?expand=1`
 
-Response:
+**Response:**
 
 ```
   {
@@ -239,11 +244,11 @@ Response:
     ]
   }
 ```
-Request for a top level Expression:
+**Request for a top level Expression:**
 
 `/collections/http%3A%2F%2Fscta.info%2Fresource%2Fscta%23eplaoulcommentary?expand=1`
 
-Response:
+**Response:**
 
 ```
   {
@@ -404,11 +409,11 @@ Response:
     ]
   }
 ```
-Request for a non-top-level expression:
+**Request for a non-top-level expression:**
 
 `/collections/http%3A%2F%2Fscta.info%2Fresource%2Flectio1`
 
-Response:
+**Response:**
 
 ```
 {
@@ -469,11 +474,11 @@ Response:
   }
 ```
 
-Request for a Manifestation:
+**Request for a Manifestation:**
 
 `/collections/http%3A%2F%2Fscta.info%2Fresource%2Fplaoulcommentary%2Fcritical`
 
-Response:
+**Response:**
 
 ```
 {
@@ -535,11 +540,11 @@ Response:
 ```
 # CTS Use Case
 
-Request for a textgroup:
+**Request for a textgroup:**
 
 `/collections/urn%3AlatinLit%3Aphi1294`
 
-Response:
+**Response:**
 
 ```
    {
@@ -587,11 +592,11 @@ Response:
   }
 ```
 
-Request for a Work:
+**Request for a Work:**
 
 `/collections/urn%3Acts%3AlatinLit%3Aphi1294%3Aphi002`
 
-Response:
+**Response:**
 
 ```
 "@id": "urn:cts:latinLit:phi1294.phi002",
@@ -637,11 +642,11 @@ Response:
   }
 ```
 
-Request for an Edition (incomplete, need to discuss Passage API first):
+**Request for an Edition (incomplete, need to discuss Passage API first):**
 
 `/collections/urn%3Acts%3AlatinLit%3Aphi1294%phi002/members/perseus-lat2`
 
-Response:
+**Response:**
 
 ```
   {
