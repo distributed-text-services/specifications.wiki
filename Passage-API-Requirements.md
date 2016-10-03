@@ -47,5 +47,15 @@ Implications for API operations:
         * descendants down to a specific depth
         * ancestors up to a specific depth
         * the lowest level of each
+* given an identifier retrieve the identifier for the next sibling:
+  * within the same parent
+  * within the next parent
+* given an identifier retrieve the identifier for the next passage of the same type (if we have a notion of passage types)
+* given an identifier retrieve the identifier for the previous sibling:
+  * within the same parent
+  * within the previous parent
+* given an identifier retrieve the identifier for the previous passage of the same type (if we have a notion of passage types)
+
+
 
 
