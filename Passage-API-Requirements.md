@@ -1,0 +1,33 @@
+
+* https://github.com/distributed-text-services/API/blob/master/userstories.csv#L7
+* https://github.com/distributed-text-services/API/blob/master/userstories.csv#L9
+* https://github.com/distributed-text-services/API/blob/master/userstories.csv#L15
+* https://github.com/distributed-text-services/API/blob/master/userstories.csv#L16
+* https://github.com/distributed-text-services/API/blob/master/userstories.csv#L31
+* https://github.com/distributed-text-services/API/blob/master/userstories.csv#L32
+* https://github.com/distributed-text-services/API/blob/master/userstories.csv#L33
+* https://github.com/distributed-text-services/API/blob/master/userstories.csv#L34
+* https://github.com/distributed-text-services/API/blob/master/userstories.csv#L35
+* https://github.com/distributed-text-services/API/blob/master/userstories.csv#L40
+* https://github.com/distributed-text-services/API/blob/master/userstories.csv#L41
+* https://github.com/distributed-text-services/API/blob/master/userstories.csv#L42
+* https://github.com/distributed-text-services/API/issues/6
+* https://github.com/distributed-text-services/API/issues/24
+* https://github.com/distributed-text-services/API/issues/26
+* https://github.com/distributed-text-services/API/issues/27
+* https://github.com/distributed-text-services/API/issues/34
+
+And potentially:
+* https://github.com/distributed-text-services/API/blob/master/userstories.csv#L26 
+* https://github.com/distributed-text-services/API/blob/master/userstories.csv#L28
+* https://github.com/distributed-text-services/API/blob/master/userstories.csv#L30
+* https://github.com/distributed-text-services/API/blob/master/userstories.csv#L46
+
+And possibly enabled by a passage API, but not a requirement of it specifically
+* https://github.com/distributed-text-services/API/blob/master/userstories.csv#L43
+* https://github.com/distributed-text-services/API/blob/master/userstories.csv#L44
+* https://github.com/distributed-text-services/API/blob/master/userstories.csv#L45
+* https://github.com/distributed-text-services/API/blob/master/userstories.csv#L47
+* https://github.com/distributed-text-services/API/issues/3
+* https://github.com/distributed-text-services/API/issues/4
+
