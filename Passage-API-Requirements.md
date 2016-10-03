@@ -31,3 +31,10 @@ And possibly enabled by a passage API, but not a requirement of it specifically
 * https://github.com/distributed-text-services/API/issues/3
 * https://github.com/distributed-text-services/API/issues/4
 
+Some requirements which aren't explicitly called out in the above, but which we know are there:
+
+* describe and navigate a "canonical" hierarchy of passages within a text that have meaning across different instantiations of that text (i.e the Hom, Il, 1.1 problem)
+* describe and navigate multiple hierarchies of passages within a text (i.e. the stephanous page question)
+
+
+
