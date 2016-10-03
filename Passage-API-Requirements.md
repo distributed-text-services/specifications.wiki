@@ -36,11 +36,16 @@ Some requirements which aren't explicitly called out in the above, but which we 
 * describe and navigate a "canonical" hierarchy of passages within a text that have meaning across different instantiations of that text (i.e the Hom, Il, 1.1 problem)
 * describe and navigate multiple hierarchies of passages within a text (i.e. the stephanous page question)
 
-Implications for an API:
+Implications for API operations:
 
-* discovery of editions or manifestations (e.g.) of a work that contain the specified passage or passage range and where the result is a set
+* query for an editions or manifestations (e.g.) of a work that contain the specified passage or passage range and where the result is a set
 * retrieve metadata about a passage
 * retrieve passage content in a requested mimetype 
 * query for a passage based upon metadata
+* given an identifier, retrieve an ordered list of passage identifiers which are children of that identifier
+    * with options to retrieve
+        * descendants down to a specific depth
+        * ancestors up to a specific depth
+        * the lowest level of each
 
 
