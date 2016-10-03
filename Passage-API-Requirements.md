@@ -1,8 +1,36 @@
 
+Implications for API operations:
+
+* query for an editions or manifestations (e.g.) of a work that contain the specified passage or passage range and where the result is a set
+* retrieve metadata about a passage
+* query for a passage based upon metadata
+* given an identifier, retrieve an ordered list of passage identifiers which are children of that identifier
+    * with options to retrieve
+        * descendants down to a specific depth
+        * ancestors up to a specific depth
+        * the lowest level of each
+* given an identifier retrieve the passage content plus the identifier for the next sibling:
+  * within the same parent
+  * within the next parent
+  * with option to not retrieve content
+* given an identifier retrieve the passage content plus the identifier for the next passage of the same type (if we have a notion of passage types)
+  * with option to not retrieve content
+* given an identifier retrieve the passage content plus the identifier for the previous sibling:
+  * within the same parent
+  * within the previous parent
+  * with option to not retrieve content
+* given an identifier retrieve the identifier for the previous passage of the same type (if we have a notion of passage types)
+  * with option to not retrieve content
+
+User Stories and Use Cases these requirements are drawn from:
+
 * https://github.com/distributed-text-services/API/blob/master/userstories.csv#L7
 * https://github.com/distributed-text-services/API/blob/master/userstories.csv#L9
 * https://github.com/distributed-text-services/API/blob/master/userstories.csv#L15
 * https://github.com/distributed-text-services/API/blob/master/userstories.csv#L16
+
+Use Cases and User Stories still to distill:
+
 * https://github.com/distributed-text-services/API/blob/master/userstories.csv#L31
 * https://github.com/distributed-text-services/API/blob/master/userstories.csv#L32
 * https://github.com/distributed-text-services/API/blob/master/userstories.csv#L33
@@ -35,27 +63,4 @@ Some requirements which aren't explicitly called out in the above, but which we 
 
 * describe and navigate a "canonical" hierarchy of passages within a text that have meaning across different instantiations of that text (i.e the Hom, Il, 1.1 problem)
 * describe and navigate multiple hierarchies of passages within a text (i.e. the stephanous page question)
-
-Implications for API operations:
-
-* query for an editions or manifestations (e.g.) of a work that contain the specified passage or passage range and where the result is a set
-* retrieve metadata about a passage
-* retrieve passage content in a requested mimetype 
-* query for a passage based upon metadata
-* given an identifier, retrieve an ordered list of passage identifiers which are children of that identifier
-    * with options to retrieve
-        * descendants down to a specific depth
-        * ancestors up to a specific depth
-        * the lowest level of each
-* given an identifier retrieve the identifier for the next sibling:
-  * within the same parent
-  * within the next parent
-* given an identifier retrieve the identifier for the next passage of the same type (if we have a notion of passage types)
-* given an identifier retrieve the identifier for the previous sibling:
-  * within the same parent
-  * within the previous parent
-* given an identifier retrieve the identifier for the previous passage of the same type (if we have a notion of passage types)
-
-
-
 
