@@ -856,7 +856,7 @@ Response:
        }
      ],
      "dts:properties": {
-       "rdf:type": "http://lawd.info/ontology/ConceptualWork",
+       "rdf:type": "http://lawd.info/ontology/WrittenWork",
        "dc:license": "https://creativecommons.org/licenses/by-sa/3.0/"
      },
      "dts:members": [
