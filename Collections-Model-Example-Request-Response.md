@@ -673,3 +673,197 @@ Response:
     ]
   }
 ```
+
+# Papyri.info Use Case
+
+**Request for a Collection:**
+
+`/collections/ddbdp`
+
+**Response:**
+
+```
+   {
+     "@id": "http://papyri.info/ddbdp",
+     "dts:capabilities": {
+       "dts:ordered": false,
+       "dts:supportsRoles": false,
+       "dts:static": true, // means no more members (i.e. works in this case) will be added
+       "dts:navigation": {
+         "dts:parents": [],
+         "dts:siblings": {}
+       }
+     },
+     "dts:description": [
+       {
+         "@lang": "eng",
+         "dc:title": "Duke Databank of Documentary Papyri",
+         "dc:publisher": "Duke Collaboratory for Classics Computing"
+       }
+     ],
+     "dts:properties": {
+       "rdf:type": "http://purl.org/dc/dcmitype/Collection",
+       "dc:license": "https://creativecommons.org/licenses/by-sa/3.0/"
+     },
+     "dts:members": [
+       { "@id": "http://papyri.info/browse/ddbdp/c.pap.jud",
+         "rdf:type": "http://purl.org/dc/dcmitype/Collection",
+         "dts:model": "http://w3id.org/dts-ontology/collection"
+       }
+    ]
+  }
+```
+
+**Request for a Series:**
+
+`/collections/ddbdp/c.pap.jud`
+
+**Response:**
+
+```
+   {
+     "@id": "http://papyri.info/ddbdp/c.pap.jud",
+     "dts:capabilities": {
+       "dts:ordered": true,
+       "dts:supportsRoles": false,
+       "dts:static": true, // means no more members (i.e. works in this case) will be added
+       "dts:navigation": {
+         "dts:parents": [
+           {
+             "@id": "http://papyri.info/ddbdp",
+             "rdf:type": "http://purl.org/dc/dcmitype/Collection",
+             "dts:model": "http://w3id.org/dts-ontology/collection"
+           }
+         ],
+         "dts:siblings": {
+          "dts:previous": {
+            "@id" : "http://papyri.info/browse/ddbdp/c.pap.gr",
+            "rdf:type": "http://purl.org/dc/dcmitype/Collection",
+            "dts:model": "http://w3id.org/dts-ontology/collection"
+           },
+           "dts:next": {
+            "@id" : "http://papyri.info/browse/ddbdp/chla",
+            "rdf:type": "http://purl.org/dc/dcmitype/Collection",
+            "dts:model": "http://w3id.org/dts-ontology/collection"
+           },
+         }
+       }
+     },
+     "dts:description": [
+       {
+         "@lang": "eng",
+         "dc:title": "DDBDP SERIES: c.pap.jud",
+         "dc:publisher": "Duke Collaboratory for Classics Computing"
+       }
+     ],
+     "dts:properties": {
+       "rdf:type": "http://purl.org/dc/dcmitype/Collection",
+       "dc:license": "https://creativecommons.org/licenses/by-sa/3.0/"
+     },
+     "dts:members": [
+       { "@id": "http://papyri.info/browse/ddbdp/c.pap.jud;3",
+         "rdf:type": "http://purl.org/dc/dcmitype/Collection",
+         "dts:model": "http://w3id.org/dts-ontology/collection"
+       }
+    ]
+  }
+```
+
+**Request for a Volume:**
+
+`/collections/ddbdp/c.pap.jud;3`
+
+**Response:**
+
+```
+   {
+     "@id": "http://papyri.info/ddbdp/c.pap.jud;3",
+     "dts:capabilities": {
+       "dts:ordered": true,
+       "dts:supportsRoles": false,
+       "dts:static": true, // means no more members (i.e. works in this case) will be added
+       "dts:navigation": {
+         "dts:parents": [
+           {
+             "@id": "http://papyri.info/ddbdp/c.pap.jud",
+             "rdf:type": "http://purl.org/dc/dcmitype/Collection",
+             "dts:model": "http://w3id.org/dts-ontology/collection"
+           }
+         ],
+         "dts:siblings": {
+         }
+       }
+     },
+     "dts:description": [
+       {
+         "@lang": "eng",
+         "dc:title": "DDBDP SERIES: c.pap.jud VOLUME 3",
+         "dc:publisher": "Duke Collaboratory for Classics Computing"
+       }
+     ],
+     "dts:properties": {
+       "rdf:type": "http://purl.org/dc/dcmitype/Collection",
+       "dc:license": "https://creativecommons.org/licenses/by-sa/3.0/"
+     },
+     "dts:members": [
+       { "@id": "http://papyri.info/browse/ddbdp/c.pap.jud;3;503",
+         "rdf:type": "http://purl.org/dc/dcmitype/Collection",
+         "dts:model": "http://w3id.org/dts-ontology/collection"
+       },
+       { "@id": "http://papyri.info/browse/ddbdp/c.pap.jud;3;516",
+         "rdf:type": "http://purl.org/dc/dcmitype/Collection",
+         "dts:model": "http://w3id.org/dts-ontology/collection"
+       }
+
+    ]
+  }
+```
+**Request for an Item:**
+
+`/collections/ddbdp/c.pap.jud;3;503`
+
+**Response:**
+
+```
+   {
+     "@id": "http://papyri.info/ddbdp/c.pap.jud;3;503",
+     "dts:capabilities": {
+       "dts:ordered": false,
+       "dts:supportsRoles": false,
+       "dts:static": true, // means no more members (i.e. works in this case) will be added
+       "dts:navigation": {
+         "dts:parents": [
+           {
+             "@id": "http://papyri.info/ddbdp/c.pap.jud",
+             "rdf:type": "http://purl.org/dc/dcmitype/Collection",
+             "dts:model": "http://w3id.org/dts-ontology/collection"
+           }
+         ],
+         "dts:siblings": {
+           "dts:next" : { 
+             "@id": "http://papyri.info/browse/ddbdp/c.pap.jud;3;516",
+             "rdf:type": "http://lawd.info/ontology/ConceptualWork",
+             "dts:model": "http://w3id.org/dts-ontology/collection"
+           }
+         }
+       }
+     },
+     "dts:description": [
+       {
+         "@lang": "eng",
+         "dc:title": "DDBDP SERIES: c.pap.jud VOLUME 3 ITEM 503",
+         "dc:publisher": "Duke Collaboratory for Classics Computing"
+       }
+     ],
+     "dts:properties": {
+       "rdf:type": "http://lawd.info/ontology/ConceptualWork",
+       "dc:license": "https://creativecommons.org/licenses/by-sa/3.0/"
+     },
+     "dts:members": [
+       { "@id": "http://papyri.info/browse/ddbdp/c.pap.jud;3;503/source",
+         "rdf:type": "http://lawd.info/ontology/Edition",
+         "dts:model": "http://w3id.org/dts-ontology/item"
+       }
+    ]
+  }
+```
