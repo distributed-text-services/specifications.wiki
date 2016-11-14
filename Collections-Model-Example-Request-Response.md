@@ -807,11 +807,11 @@ Response:
      },
      "dts:members": [
        { "@id": "http://papyri.info/browse/ddbdp/c.pap.jud;3;503",
-         "rdf:type": "http://purl.org/dc/dcmitype/Collection",
+         "rdf:type": "http://lawd.info/ontology/ConceptualWork",
          "dts:model": "http://w3id.org/dts-ontology/collection"
        },
        { "@id": "http://papyri.info/browse/ddbdp/c.pap.jud;3;516",
-         "rdf:type": "http://purl.org/dc/dcmitype/Collection",
+         "rdf:type": "http://lawd.info/ontology/ConceptualWork",
          "dts:model": "http://w3id.org/dts-ontology/collection"
        }
 
