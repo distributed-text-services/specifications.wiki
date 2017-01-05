@@ -6,3 +6,4 @@ DTS proposals and discussion papers:
 * [[Collections Modeling Proposal | Collections-Model-Example-Request-Response]]
   * [[DTS as Collections | http://imgur.com/DB6GaPO]]
   * [[Text on DTS as Collections |https://github.com/distributed-text-services/API/wiki/DTS-As-Collections]]
+  * [Collections API Proposal Notes](https://github.com/distributed-text-services/API/wiki/Collections-API-Proposal-Notes)
