@@ -66,3 +66,10 @@ The combination of the `host`,`schemes` and `basePath` values are specific to in
 
 If your service requires authentication, this information can also be expressed via the specification. For more information on the above points and instructions on implementation authentication protocols, see the [Swagger Specification](http://swagger.io/specification/)
 
+## Testing
+
+Once you have completed the above steps, you should be able to test your API  using the Swagger-UI that is deployed in the Distributed Text Services GitHub Pages at https://distributed-text-services.github.io/collection-api/
+
+Enter the url at which you serve the swagger specification in the input box at the top of the UI and click Explore. 
+
+
