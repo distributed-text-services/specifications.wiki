@@ -70,6 +70,10 @@ If your service requires authentication, this information can also be expressed 
 
 Once you have completed the above steps, you should be able to test your API  using the Swagger-UI that is deployed in the Distributed Text Services GitHub Pages at https://distributed-text-services.github.io/collection-api/
 
-Enter the url at which you serve the swagger specification in the input box at the top of the UI and click Explore. 
+1. Enter the url at which you serve the swagger specification in the input box at the top of the UI and click Explore. 
+
+2. You should see the Collections topic and be able to click Expand Operations to see the list of all the available operations.
+
+3. Use the Try it Out! Buttons for each operation to test the request/response to your API.
 
 
