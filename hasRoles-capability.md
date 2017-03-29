@@ -1,4 +1,4 @@
-The collections `hasRoles` capability is intended to enable the publisher of a collection to assert that a member item of a collection has one or more special roles in the context of that collection. Two important assumptions motivate this design:
+The collections `hasRoles` capability is intended to enable the publisher of a collection to assert that a member item of a collection has one or more special roles __in the context of that collection__. Two important assumptions motivate this design:
 
 1. Member items of a collection can exist on their own outside of any given collection and may belong to multiple unrelated collections, published by the same or different publishers
 
