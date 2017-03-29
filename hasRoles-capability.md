@@ -16,6 +16,6 @@ In these two use cases, "default" and "canonical" are similar but may not convey
 
 ## Extended Usage
 
-The Beta maṣāḥǝft model has collections contained up of members which each have a different relationship to the collection.  For example a collection of hymns has member items with relationships to the parent collection such as saws:formsPartOf, saws:isAttributedToAuthor, saws:follows, ecrm:P129_is_about. 
+The Beta maṣāḥǝft model has collections contained up of members which each have a different relationship to the parent collection.  For example a collection of hymns has member items with relationships to the parent collection such as saws:formsPartOf, saws:isAttributedToAuthor, saws:follows, ecrm:P129_is_about. 
 
 
