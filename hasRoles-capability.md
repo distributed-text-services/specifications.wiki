@@ -4,6 +4,8 @@ The collections `hasRoles` capability is intended to enable the publisher of a c
 
 2. An item may take on a special meaning that only applies within the context of a given collection
 
+## Original Intent
+
 The follow two use cases drove the original thinking behind the design:
 
 In the CTS model, a Work is be a collection which contains multiple editions and translations as member items. The publisher of a CTS collection may want to designate one of these editions as the 'default' edition to be served for a work. Which edition is the 'default' may change over time as new editions are added to the collection.  
@@ -11,6 +13,8 @@ In the CTS model, a Work is be a collection which contains multiple editions and
 In the SCTA model, expressions contain collections of manifestations. One of those manifestations may be deemed the "canonical" manifestation within the context of that collection. 
 
 In these two use cases, "default" and "canonical" are similar but may not convey the exactly same meaning, nor the same implications for clients of the collection. But each are special roles that apply to member items within the context of the collection.  
+
+## Extended Usage
 
 The Beta maṣāḥǝft model has collections contained up of members which each have a different relationship to the collection.  For example a collection of hymns has member items with relationships to the parent collection such as saws:formsPartOf, saws:isAttributedToAuthor, saws:follows, ecrm:P129_is_about. 
 
