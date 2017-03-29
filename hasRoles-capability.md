@@ -12,7 +12,7 @@ In the CTS model, a Work is a collection which contains multiple editions and tr
 
 In the SCTA model, expressions contain collections of manifestations. One of those manifestations may be deemed the "canonical" manifestation within the context of that collection. 
 
-In these two use cases, "default" and "canonical" are similar but may not convey the exactly same meaning, nor the same implications for clients of the collection. But each are special roles that apply to member items within the context of the collection.  
+In these two use cases, "default" and "canonical" are similar but may not convey the exactly same meaning, nor the same implications for clients of the collection. But each are special roles that apply to member items only in relation to their presence in the collection.  
 
 ## Extended Usage
 
