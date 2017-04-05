@@ -34,5 +34,5 @@ Roles could be a way to classify these different kinds of members.
 
 A diagram is a very hard to draw because what I imagine here is a three-dimensional tree. But here's an attempt.
 
-![roles tree](https://goo.gl/photos/LaY1wAGYiT6A8ruk7)
+![roles tree](https://photos.google.com/share/AF1QipM_xyKRLLjDjf4SEmeTDcxGp9EeF8BelgU1NjHobloVezsSoST7WF7foYji8lspqg/photo/AF1QipPIwGAsYo852J87mBQoBteYX5Skbn1cSG6XJLpp)
 
