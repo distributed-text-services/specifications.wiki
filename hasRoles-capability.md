@@ -22,13 +22,13 @@ The Beta maṣāḥǝft model has collections contained up of members which each
 
 The cases Bridget describe cohere with my original understanding. 
 
-However, I would also add that understood roles as a way to create separate categories / subclasses of different types of "members". 
+However, I would also add that I also understood roles as a way to create separate categories / subclasses of different types of "members". 
 
-If we're only talking about workGroups having members, then it might seem obvious that the members of a workGroup are works. 
+If we're only talking about workGroups having members, then it might seem obvious that the members of a workGroup are works. And that's that.
 
 But it's not so obvious if a collection can extend to chapter 1 in a text. 
 
-Chapter may contain parts (such as section 1, section 2), but chapter 1 might also have 1, 5, or 100, manifestations/versions. These can be considered members of the chapter 1 collection but they are certainly different.
+Chapter 1 may contain parts (such as section 1, section 2), but chapter 1 might also have 1, 5, or 100, manifestations/versions. These can be considered members of the chapter 1 collection, but they are certainly different.
 
 Roles could be a way to classify these different kinds of members. 
 
@@ -37,3 +37,15 @@ A diagram is a very hard to draw because what I imagine here is a three-dimensio
 ![roles tree](https://lh3.googleusercontent.com/KXGhr4ju_YL3ADKbU5RkiX8tdB3jSoM-RIIYPoXj7Qe2EFHIFNO-mGD7ty3IaBOUBje7yGc_m3y7Q4pTod4zqR8BcXiTi7s2t16zWW03peDV8dVaygJyauJp3rfPZStVrfUywi147QpNkw4EIeWU_YJXasv8DODYqUizbUmfxUSyDaHtRwQ5D75zrXeQMHn2csWI8NskcY9LQ6XUbRcwd9z8scsoh1BI-m_VeV6JM3x8nVewGja-JUuEoZQFozPvZt1O3wxJtQF8nCN9oRKLRLrEhzWWeddDqT2Ikmqr1Nk87RDlkmnkXxbB8qULeL2Dobq1OvXcPAxxwlKior5MiXKLrAEyrQxTml93aKegPAM0dXTJWdXWR2-YY1ZFz4K0mKYYT-EWAPNppCGEzOfyCtH1mHOk6PsKvc0T7-oQuGXtfVZcNfpUz4e9xH3p79LHA32UeXNwrzZUfLCS3euuUDeGwfaoSnA4LdHPTdfrl-nOaUAgtn_55pADfve-7VYZtSPPdjCfwjog5pSX8AHjqT8TAKXopuf28NA_JXr3y7hlNcjoNQ94pb-f_ffm072MOG2ReY6XbL0f0n6zEGHEKmrczOqMXTCdAwWvotFG85W95Mj9ERF1=w1440-h1080-no)
 
 In this picture, chapter 1 at the center would be the collection and would have at least two kinds of members. 1. Sections and Manifestation/Version Chapters.
+
+Sections, when functioning as a collection, in turn would have two categories of sub sections. 1. Sub-sections (not shown) and 2. Manifestation/Version Sections.
+
+This then is a slightly different use of roles to what Bridget introduced, because a second use of role might be necessary to distinguish a particular member within its member sub-class. 
+
+So we might want the default manifestation / version of chapter 1. 
+
+The default manifestation / version of chapter 1 might then be classified as follows.
+
+- Member
+ - Manifestation (type="member" role="manifestation")
+  - Default (type="member" role="manifestation default")
