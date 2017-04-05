@@ -18,4 +18,21 @@ In these two use cases, "default" and "canonical" are similar but may not convey
 
 The Beta maṣāḥǝft model has collections contained up of members which each have a different relationship to the parent collection.  For example a collection of hymns has member items with relationships to the parent collection such as saws:formsPartOf, saws:isAttributedToAuthor, saws:follows, ecrm:P129_is_about. 
 
+## Follow up from Jeff
+
+The cases Bridget describe cohere with my original understanding. 
+
+However, I would also add that understood roles as a way to create separate categories / subclasses of different types of "members". 
+
+If we're only talking about workGroups having members, then it might seem obvious that the members of a workGroup are works. 
+
+But it's not so obvious if a collection can extend to chapter 1 in a text. 
+
+Chapter may contain parts (such as section 1, section 2), but chapter 1 might also have 1, 5, or 100, manifestations/versions. These can be considered members of the chapter 1 collection but they are certainly different.
+
+Roles could be a way to classify these different kinds of members. 
+
+A diagram is a very hard to draw because what I imagine here is a three-dimensional tree. But here's an attempt.
+
+![roles tree](https://photos.google.com/photo/AF1QipN0r3ijqPF9hAK23ctHZ4NXuo2fWOXzT1AkOnnb)
 
