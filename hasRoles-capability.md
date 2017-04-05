@@ -46,6 +46,6 @@ So we might want the default manifestation / version of chapter 1.
 
 The default manifestation / version of chapter 1 might then be classified as follows.
 
-- Member
- - Manifestation (type="member" role="manifestation")
-  - Default (type="member" role="manifestation default")
+* Member
+  * Manifestation (type="member" role="manifestation")
+    * Default (type="member" role="manifestation default")
