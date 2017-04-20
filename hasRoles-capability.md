@@ -49,3 +49,5 @@ The default manifestation / version of chapter 1 might then be classified as fol
 * Member
   * Manifestation (type="member" role="manifestation")
     * Default (type="member" role="manifestation default")
+
+See also discussion thread at https://groups.google.com/d/msg/distributed-text-services/ET7XnQx4RG8/brE4ItsTAQAJ
