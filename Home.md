@@ -1,5 +1,6 @@
-Minutes of Meetings:
+Minutes of Meetings (reverse chronological order):
 
+* [[2017.09.28]]
 * [[2017.09.14]]
 
 DTS proposals and discussion papers:
