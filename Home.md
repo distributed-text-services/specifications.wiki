@@ -1,3 +1,7 @@
+Minutes of Meetings:
+
+* [[2017.09.14]]
+
 DTS proposals and discussion papers:
 
 * [[A Distributed Text Service Modeling Proposal | http://lombardpress.org/2016/06/12/DTS-modeling-proposal/]]
