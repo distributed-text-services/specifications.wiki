@@ -2,7 +2,13 @@ This is a decision tree for the following issue:
 
 https://github.com/distributed-text-services/collection-api/issues/70
 
-It is based on text proposed by Thibault.  For each item, please enter your name, with an annotation saying "prefer", "can live with", "cannot live with", or "correction", with text to explain why.  I will provide examples using my own name.  Looking at everyone's feedback we will try to find areas of consensus.
+It is based on text proposed by Thibault.  For each item, please enter your name, with an annotation saying one of the following:
+* "prefer", whether you prefer the proposed text or something else
+* "can live with", meaning this is not your preference but you would accept it
+* "cannot live with", meaning this is a deal breaker for you
+* "correction", with text to correct a technical error
+* "concur", meaning you can live with whatever the group decides
+I will provide examples using my own name.  Looking at everyone's feedback we will try to find areas of consensus.
 
 # Default media type for document endpoints
 
