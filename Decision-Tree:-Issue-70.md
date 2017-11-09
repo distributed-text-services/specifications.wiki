@@ -46,18 +46,21 @@ I will provide examples using my own name.  Looking at everyone's feedback we wi
 ** Decision **: Well-formed.
 
 # Default media type for fragments (e.g. in query / fulltext responses)
-7. the use of <ab type="extractedFragment"> or similar
+7. the use of `<ab type="extractedFragment">` or similar
 * *Jonathan*: I prefer this.
 * *Bridget*: concur
-
-
 
 8. the use of an existing wrapper outside of TEI
 * *Jonathan*: I can live with this.
 * *Bridget*: concur
+
 9. the use of a new wrapper for DTS
 * *Jonathan*: I can live with this.
 * *Bridget*: concur
+
 10. the request for a new tag in TEI
 * *Jonathan*: I prefer not to wait for TEI to do anything new.
-* *Bridget*: agree with Jonathan, I prefer not to to have a dependency on a TEI change
+* *Bridget*: agree with Jonathan, I prefer not to have a dependency on a TEI change
+
+** Decision **: For 7-10, we will make up our own wrapper and propose it to TEI.
+** Action **: Hugh to propose a suitable wrapper.
