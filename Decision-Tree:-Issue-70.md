@@ -17,7 +17,7 @@ I will provide examples using my own name.  Looking at everyone's feedback we wi
 * *Jonathan*: Prefer the following: leave the media type up to the server, let servers and clients use content mediation.  Perhaps say that a server must be able to serve a TEI document if it is available.
 * *Bridget*: Somewhere between _prefer_ and _can live with_. I think starting with TEI/XML as a requirement makes sense, but it would be good to leave open the possibility for this to change in the future.
 
-** Decision **: Restrict to TEI, we can open it up later if there is a reason to.
+** Decision **: Support for TEI is mandatory, we can open it up later if there is a reason to.
 
 2. A DTS API can serve any other content types
 * *Jonathan*: Question - Under what circumstances would we allow this?  If a server must provide application/tei+xml, and that is the usage we foresee, why allow this?
