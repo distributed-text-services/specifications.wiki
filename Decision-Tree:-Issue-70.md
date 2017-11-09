@@ -32,7 +32,7 @@ I will provide examples using my own name.  Looking at everyone's feedback we wi
 * *Jonathan*: Question: Well-formed fragment?  Well-balanced fragment?  It should probably be one of the two.
 * *Bridget*: concur
 # Default media type for fragments (e.g. in query / fulltext responses)
-7. the use of <ab type="extractedFragment"> or similar
+7. the use of `<ab type="extractedFragment">` or similar
 * *Jonathan*: I prefer this.
 * *Bridget*: concur
 8. the use of an existing wrapper outside of TEI
