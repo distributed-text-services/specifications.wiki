@@ -17,24 +17,41 @@ I will provide examples using my own name.  Looking at everyone's feedback we wi
 * *Jonathan*: Prefer the following: leave the media type up to the server, let servers and clients use content mediation.  Perhaps say that a server must be able to serve a TEI document if it is available.
 * *Bridget*: Somewhere between _prefer_ and _can live with_. I think starting with TEI/XML as a requirement makes sense, but it would be good to leave open the possibility for this to change in the future.
 
+** Decision **: Restrict to TEI, we can open it up later if there is a reason to.
+
 2. A DTS API can serve any other content types
 * *Jonathan*: Question - Under what circumstances would we allow this?  If a server must provide application/tei+xml, and that is the usage we foresee, why allow this?
 * *Bridget*: I think the answer to Jonathan's question is that a text which can't serve its passages at TEI/XMl but could provide the entire document in some other format, such as PDF, should be able to be served by the collections part of the api.
+
+** Decision **: We will allow a DTS API to serve other content types.
 
 3. In case of XML media type, the response must be well-formed xml
 * *Bridget*: prefer
 4. In case of a TEI Media Type, the response must be well-formed XML
 * *Bridget*: prefer
+
+** Decision **: Restrict to well formed for #3 and #4, we can loosen this later if need be.
+
 5. In case of a TEI Media Type, the response must either be a full TEI document or a fragment
 * *Jonathan*: Question: Well-formed fragment?  Well-balanced fragment?  It should probably be one of the two.
 * *Bridget*: concur
+
+** Decision **: Well-formed.  
+** Decision **: Thibault to raise separate issue on metadata.
+
 6. In case of a TEI Media Type, the response should be valid TEI Fragment
 * *Jonathan*: Question: Well-formed fragment?  Well-balanced fragment?  It should probably be one of the two.
 * *Bridget*: concur
+
+** Decision **: Well-formed.
+
 # Default media type for fragments (e.g. in query / fulltext responses)
-7. the use of `<ab type="extractedFragment">` or similar
+7. the use of <ab type="extractedFragment"> or similar
 * *Jonathan*: I prefer this.
 * *Bridget*: concur
+
+
+
 8. the use of an existing wrapper outside of TEI
 * *Jonathan*: I can live with this.
 * *Bridget*: concur
